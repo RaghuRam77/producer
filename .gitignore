@@ -1,0 +1,32 @@
+# Maven target directory
+/target/
+
+# IntelliJ IDEA files
+/.idea/
+/*.iml
+/out/
+
+# Logs
+*.log
+logs/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Application properties
+/src/main/resources/application.properties
+/src/main/resources/application.yml
+
+# Environment variable files
+.env
+
+# Dependency directories
+/.mvn/
+/.mvnw
+/mvnw.cmd
+
+# Build files
+*.jar
+*.war
+*.ear
